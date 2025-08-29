@@ -1,0 +1,11 @@
+.git
+.gitignore
+.mvn
+mvnw
+mvnw.cmd
+target
+*.log
+.DS_Store
+**/node_modules
+**/dist
+**/build
